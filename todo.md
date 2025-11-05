@@ -17,4 +17,5 @@
 - [x] Remover página de configurações de GitHub
 - [x] Remover rota de Settings do App.tsx
 - [x] Exportar arquivos em formato .zip
+- [x] Implantar site permanentemente
 
